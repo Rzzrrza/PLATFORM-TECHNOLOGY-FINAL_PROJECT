@@ -20,3 +20,16 @@
 
 ---
 
+## Prerequisites & Installation
+
+No external third-party packages (`pip`) are required—the simulator runs entirely on Python's standard library (`tkinter`).
+
+1. **Ensure Python 3 is installed** on your system (with `tcl/tk` enabled).
+   * *Linux (Ubuntu/Debian) users:* If Tkinter is not pre-installed, run:
+     ```bash
+     sudo apt install python3-tk
+     ```
+2. **Clone or download** this repository:
+   ```bash
+   git clone [https://github.com/your-username/seekwise.git](https://github.com/your-username/seekwise.git)
+   cd seekwise
